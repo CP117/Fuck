@@ -1,145 +1,393 @@
 {
-  "timestamp_utc": "2026-06-26T22:58:57.951179+00:00",
-  "monotonic_seconds": 117035.0118377,
+  "timestamp_utc": "2026-06-27T00:22:57.285467+00:00",
+  "monotonic_seconds": 122074.3461218,
   "process_health": {},
   "snapshot_meta_stocks": {
-    "last_full_sweep_at": "2026-06-26T22:54:38.686091+00:00",
-    "last_batch_at": "2026-06-26T22:58:54.027108+00:00",
-    "current_batch_index": 11,
-    "highest_completed_batch": 9,
+    "last_full_sweep_at": "2026-06-27T00:21:49.283840+00:00",
+    "last_batch_at": "2026-06-27T00:22:19.147503+00:00",
+    "current_batch_index": 2,
+    "highest_completed_batch": 0,
     "total_batches": 34,
     "universe_size": 3377,
     "rows_scored": 3227,
-    "evaluations_ever": 73641,
-    "current_sweep_scanned": 1050,
-    "sweeps_completed": 22
+    "evaluations_ever": 95658,
+    "current_sweep_scanned": 96,
+    "sweeps_completed": 29
   },
   "top10_priority_lane": {
     "running": true,
     "started_at_epoch": 1782479484.3348987,
-    "uptime_seconds": 35253.6161634922,
+    "uptime_seconds": 40292.950469493866,
     "last_tick_at_epoch": 1782479721.6810532,
-    "last_tick_seconds_ago": 35016.27001070976,
+    "last_tick_seconds_ago": 40055.60431647301,
     "last_tick_symbols_rescored": 32,
     "last_tick_error": "",
     "total_ticks": 5,
     "total_symbols_rescored": 75,
-    "consecutive_slow": 617,
+    "consecutive_slow": 705,
     "consecutive_fast": 0,
     "monitor_only": true,
     "last_sleep_seconds": 56.953125,
-    "last_tick_elapsed_seconds": 3.0994415283203125e-06,
+    "last_tick_elapsed_seconds": 1.621246337890625e-05,
     "viewport_first_pass": {
       "tracked_total": 27,
       "ttl_seconds": 600,
       "recent_first_pass": [
         {
           "symbol": "BB",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AX",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BBT",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BDC",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ANET",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BHE",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AAP",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AVS",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BANC",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AGRO",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ASB",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ALV",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BIO",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AHRT",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AVTR",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AIR",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BCC",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ACVA",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ADC",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ABBV",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "BDJ",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ASGI",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "ALK",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AVK",
-          "age_seconds": 35016.3
+          "age_seconds": 40055.6
         },
         {
           "symbol": "AVNS",
-          "age_seconds": 35070.0
+          "age_seconds": 40109.3
         }
       ]
     }
   },
   "threads": [
     {
-      "tid": 605468,
-      "name": "yahoo-chart_0",
+      "tid": 685228,
+      "name": "Thread-170639 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 302, in _run_via_pool\n    with pool:",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 521, in acquire\n    self._cond.wait(timeout)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 369, in wait\n    waiter.acquire()"
+      ]
+    },
+    {
+      "tid": 693716,
+      "name": "Thread-170638 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 302, in _run_via_pool\n    with pool:",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 521, in acquire\n    self._cond.wait(timeout)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 369, in wait\n    waiter.acquire()"
+      ]
+    },
+    {
+      "tid": 686240,
+      "name": "Thread-170637 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 685852,
+      "name": "Thread-170636 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 683596,
+      "name": "Thread-170635 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 685800,
+      "name": "Thread-170634 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 686144,
+      "name": "Thread-170633 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 686012,
+      "name": "Thread-170632 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 686028,
+      "name": "Thread-170631 (_run_via_pool)",
+      "daemon": false,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 303, in _run_via_pool\n    return callee(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 267, in _download_one_threaded\n    _download_one(ticker, start, end, auto_adjust, back_adjust, repair,",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 281, in _download_one\n    data = Ticker(ticker).history(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 210, in history\n    data = get_fn(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 371, in get\n    response = self._make_request(url, request_method = self._session.get, params=params, timeout=timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 417, in _make_request\n    response = request_method(**request_args)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 732, in _request_once\n    c.perform()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 502, in perform\n    ret = lib.curl_easy_perform(self._curl)"
+      ]
+    },
+    {
+      "tid": 686972,
+      "name": "<unknown>",
+      "daemon": false,
+      "alive": false,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1086, in _bootstrap_inner\n    self._delete()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1028, in run\n    del self._target, self._args, self._kwargs",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\multitasking\\__init__.py\", line 302, in _run_via_pool\n    with pool:",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 270, in _download_one_threaded\n    if progress:",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 297, in _download_one\n    return data",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 95, in wrapper\n    return result",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\base.py\", line 132, in history\n    return self._lazy_load_price_history().history(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 95, in wrapper\n    return result",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\scrapers\\history.py\", line 521, in history\n    return df",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 95, in wrapper\n    return result",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 381, in get\n    return response",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 95, in wrapper\n    return result",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\data.py\", line 434, in _make_request\n    return response",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 842, in get\n    return self.request(method=\"GET\", url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 795, in request\n    return self._request_once(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\requests\\session.py\", line 749, in _request_once\n    c.reset()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\curl_cffi\\curl.py\", line 508, in perform\n    self.clean_handles_and_buffers(clear_headers, clear_resolve)"
+      ]
+    },
+    {
+      "tid": 685200,
+      "name": "yahoo-chart_7",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
+      ]
+    },
+    {
+      "tid": 685144,
+      "name": "yahoo-chart_6",
       "daemon": true,
       "alive": true,
       "stack": [
@@ -162,6 +410,123 @@
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 796, in connect\n    sock_and_verified = _ssl_wrap_socket_and_match_hostname(",
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 975, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(",
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\util\\ssl_.py\", line 411, in ssl_wrap_socket\n    context.load_verify_locations(ca_certs, ca_cert_dir, ca_cert_data)"
+      ]
+    },
+    {
+      "tid": 685468,
+      "name": "yahoo-chart_5",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
+      ]
+    },
+    {
+      "tid": 685460,
+      "name": "yahoo-chart_4",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 119, in _worker\n    work_item.run(ctx)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 86, in run\n    result = ctx.run(self.task)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 73, in run\n    return fn(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yahoo_chart_provider.py\", line 49, in _fetch_one\n    res = resilient_get(url, params=_PARAMS, headers={'Accept': 'application/json'}, cfg=cfg)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\http_client.py\", line 194, in resilient_get\n    resp = requests.get(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\adapters.py\", line 696, in send\n    resp = conn.urlopen(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 788, in urlopen\n    response = self._make_request(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 464, in _make_request\n    self._validate_conn(conn)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 1106, in _validate_conn\n    conn.connect()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 796, in connect\n    sock_and_verified = _ssl_wrap_socket_and_match_hostname(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 975, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\util\\ssl_.py\", line 411, in ssl_wrap_socket\n    context.load_verify_locations(ca_certs, ca_cert_dir, ca_cert_data)"
+      ]
+    },
+    {
+      "tid": 685204,
+      "name": "yahoo-chart_3",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
+      ]
+    },
+    {
+      "tid": 685156,
+      "name": "yahoo-chart_2",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 119, in _worker\n    work_item.run(ctx)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 86, in run\n    result = ctx.run(self.task)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 73, in run\n    return fn(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yahoo_chart_provider.py\", line 49, in _fetch_one\n    res = resilient_get(url, params=_PARAMS, headers={'Accept': 'application/json'}, cfg=cfg)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\http_client.py\", line 194, in resilient_get\n    resp = requests.get(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\adapters.py\", line 696, in send\n    resp = conn.urlopen(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 788, in urlopen\n    response = self._make_request(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 464, in _make_request\n    self._validate_conn(conn)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 1106, in _validate_conn\n    conn.connect()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 796, in connect\n    sock_and_verified = _ssl_wrap_socket_and_match_hostname(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 975, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\util\\ssl_.py\", line 411, in ssl_wrap_socket\n    context.load_verify_locations(ca_certs, ca_cert_dir, ca_cert_data)"
+      ]
+    },
+    {
+      "tid": 685128,
+      "name": "yahoo-chart_1",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 119, in _worker\n    work_item.run(ctx)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 86, in run\n    result = ctx.run(self.task)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 73, in run\n    return fn(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yahoo_chart_provider.py\", line 49, in _fetch_one\n    res = resilient_get(url, params=_PARAMS, headers={'Accept': 'application/json'}, cfg=cfg)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\http_client.py\", line 194, in resilient_get\n    resp = requests.get(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\requests\\adapters.py\", line 696, in send\n    resp = conn.urlopen(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 788, in urlopen\n    response = self._make_request(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 464, in _make_request\n    self._validate_conn(conn)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connectionpool.py\", line 1106, in _validate_conn\n    conn.connect()",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 796, in connect\n    sock_and_verified = _ssl_wrap_socket_and_match_hostname(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\connection.py\", line 975, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\urllib3\\util\\ssl_.py\", line 411, in ssl_wrap_socket\n    context.load_verify_locations(ca_certs, ca_cert_dir, ca_cert_data)"
+      ]
+    },
+    {
+      "tid": 683604,
+      "name": "yahoo-chart_0",
+      "daemon": true,
+      "alive": true,
+      "stack": [
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
       ]
     },
     {
@@ -661,7 +1026,11 @@
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
-        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 119, in _worker\n    work_item.run(ctx)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 86, in run\n    result = ctx.run(self.task)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 73, in run\n    return fn(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\utils.py\", line 92, in wrapper\n    result = func(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\venv\\Lib\\site-packages\\yfinance\\multi.py\", line 167, in download\n    _time.sleep(0.01)"
       ]
     },
     {
@@ -709,9 +1078,10 @@
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 2168, in score_symbol_rows\n    symbol_to_quote.update(download_quotes(group, 'stocks'))",
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 2060, in download_quotes\n    return run_quote_chain(symbols, market, chain)",
         "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\base.py\", line 449, in run_quote_chain\n    payload = fetcher(pending, market) or {}",
-        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yahoo_chart_provider.py\", line 135, in fetch\n    for fut in as_completed(futures, timeout=20):",
-        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\_base.py\", line 237, in as_completed\n    waiter.event.wait(wait_timeout)",
-        "  File \"C:\\Python314\\Lib\\threading.py\", line 670, in wait\n    signaled = self._cond.wait(timeout)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yfinance_provider.py\", line 22, in fetch\n    return download_quotes_yfinance_only(symbols, market)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 1938, in download_quotes_yfinance_only\n    data = _yf_download_with_timeout(",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 91, in _yf_download_with_timeout\n    out = fut.result(timeout=_YF_BATCH_TIMEOUT_SECONDS)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\_base.py\", line 445, in result\n    self._condition.wait(timeout)",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 373, in wait\n    gotit = waiter.acquire(True, timeout)"
       ]
     },
@@ -724,7 +1094,18 @@
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
-        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 116, in _worker\n    work_item = work_queue.get(block=True)"
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 119, in _worker\n    work_item.run(ctx)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 86, in run\n    result = ctx.run(self.task)",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\thread.py\", line 73, in run\n    return fn(*args, **kwargs)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\snapshot_store.py\", line 974, in _sweep_one_batch\n    envelope = get_results_batch(batch=batch_idx, limit=limit, market=market)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\result_store.py\", line 140, in get_results_batch\n    scored_rows = score_symbol_rows(slice_rows)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 2168, in score_symbol_rows\n    symbol_to_quote.update(download_quotes(group, 'stocks'))",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\scoring_service.py\", line 2060, in download_quotes\n    return run_quote_chain(symbols, market, chain)",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\base.py\", line 449, in run_quote_chain\n    payload = fetcher(pending, market) or {}",
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\providers\\yahoo_chart_provider.py\", line 135, in fetch\n    for fut in as_completed(futures, timeout=20):",
+        "  File \"C:\\Python314\\Lib\\concurrent\\futures\\_base.py\", line 237, in as_completed\n    waiter.event.wait(wait_timeout)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 670, in wait\n    signaled = self._cond.wait(timeout)",
+        "  File \"C:\\Python314\\Lib\\threading.py\", line 373, in wait\n    gotit = waiter.acquire(True, timeout)"
       ]
     },
     {
@@ -736,7 +1117,7 @@
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1044, in _bootstrap\n    self._bootstrap_inner()",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)",
         "  File \"C:\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)",
-        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\snapshot_store.py\", line 1191, in _scan_loop_target\n    time.sleep(_INTER_BATCH_SLEEP)"
+        "  File \"C:\\Users\\ispai\\Downloads\\market-refinement-dashboard-leveraged (20)\\app\\services\\snapshot_store.py\", line 1143, in _scan_loop_target\n    time.sleep(_SATURATED_POLL_S)"
       ]
     },
     {
@@ -787,9 +1168,9 @@
         "  File \"C:\\Python314\\Lib\\asyncio\\runners.py\", line 127, in run\n    return self._loop.run_until_complete(task)",
         "  File \"C:\\Python314\\Lib\\asyncio\\base_events.py\", line 706, in run_until_complete\n    self.run_forever()",
         "  File \"C:\\Python314\\Lib\\asyncio\\base_events.py\", line 677, in run_forever\n    self._run_once()",
-        "  File \"C:\\Python314\\Lib\\asyncio\\base_events.py\", line 2008, in _run_once\n    event_list = self._selector.select(timeout)",
-        "  File \"C:\\Python314\\Lib\\asyncio\\windows_events.py\", line 446, in select\n    self._poll(timeout)",
-        "  File \"C:\\Python314\\Lib\\asyncio\\windows_events.py\", line 775, in _poll\n    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)"
+        "  File \"C:\\Python314\\Lib\\asyncio\\base_events.py\", line 2047, in _run_once\n    handle = None  # Needed to break cycles when an exception occurs.",
+        "  File \"C:\\Python314\\Lib\\asyncio\\windows_events.py\", line 453, in select\n    tmp = None",
+        "  File \"C:\\Python314\\Lib\\asyncio\\windows_events.py\", line 817, in _poll\n    self._unregistered.clear()"
       ]
     }
   ],
